@@ -1,25 +1,25 @@
 class CoinCli < Formula
   desc "A Rust CLI for the Coinbase Advanced Trade API"
   homepage "https://github.com/HighDesertCode/coin-cli"
-  version "0.0.8"
+  version "0.1.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/HighDesertCode/coin-cli/releases/download/v0.0.8/coin-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "a103c2348a9b900e98ec0b6994fe94e8387c4ed7c710622ce145cbc758d4842f"
+      url "https://github.com/HighDesertCode/coin-cli/releases/download/v0.1.0/coin-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "d82c312ee9034d88caede19ca03ef7efea54d87ec92e8158106dfaf8f1d98985"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/HighDesertCode/coin-cli/releases/download/v0.0.8/coin-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "2a435708e2e9871591112b50c3dbc084e7dd8a3258a76f4671ea561229d1ffe6"
+      url "https://github.com/HighDesertCode/coin-cli/releases/download/v0.1.0/coin-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "395593df3d682ab2364d3b71e1b02206e4505988c881dd11b326b64df9d62018"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/HighDesertCode/coin-cli/releases/download/v0.0.8/coin-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e6d129f46528cf5c4742e2b24ab88a9afa21f5fbdd9e8e4add3cd33c291127ff"
+      url "https://github.com/HighDesertCode/coin-cli/releases/download/v0.1.0/coin-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e55eb79711be400f7fbffa1ffc37237aee3a7ab3a9b9945f3bbae33730374016"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/HighDesertCode/coin-cli/releases/download/v0.0.8/coin-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "afbb75d2343a5f689d7913efe678558588c85f0484e8d8344752442dfe4c1ac3"
+      url "https://github.com/HighDesertCode/coin-cli/releases/download/v0.1.0/coin-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "4edac2d4c1e572666dfdc9081fe86204ab384578311f73cc5afcc650ab7b2ee9"
     end
   end
   license "MIT"
